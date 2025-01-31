@@ -65,4 +65,20 @@ npm run dev
 - Frontend: Vue.js 3 with Tailwind CSS
 - Backend: Node.js with Express
 - Audio Processing: FFmpeg
-- Video Download: YouTube-DL 
+- Video Download: YouTube-DL
+
+## Licence
+
+This project is licensed under the MIT License - see the [LICENCE](LICENCE) file for details.
+
+🇬🇧 The MIT License is a permissive license that allows you to:
+- Use the software commercially
+- Modify the source code
+- Distribute the software
+- Use it privately
+
+🇫🇷 La Licence MIT est une licence permissive qui vous permet de :
+- Utiliser le logiciel commercialement
+- Modifier le code source
+- Distribuer le logiciel
+- L'utiliser en privé 
